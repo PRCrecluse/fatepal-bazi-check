@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "fatepal-bazi-check"
+version = "1.0.0"
+description = "Validate Four Pillars transcriptions locally"
+requires-python = ">=3.9"
+readme = "README.md"
+license = {file="LICENSE"}
+[project.scripts]
+fatepal-bazi-check = "fatepal_bazi_check:main"
+[tool.setuptools]
+py-modules = ["fatepal_bazi_check"]
+[project.urls]
+Source = "https://github.com/PRCrecluse/fatepal-bazi-check"
