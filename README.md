@@ -1,5 +1,7 @@
 # FatePal 四柱录入校验器
 
+[English usage guide](README.en.md)
+
 录入「甲子 戊寅 丙申 戊子」，四对干支各自都在六十甲子里。问题出在前两柱的搭配。按甲年起月，寅月应为丙寅。程序会指出这处差别，供你回查原始记录，并保留录入值。
 
 适用于古籍校勘、电子表格清洗和排盘软件回归测试。Python 3.9 及以上，运行和测试只用标准库。全程离线，接受年、月、日、时四柱，无需姓名、地点或出生日期。
@@ -84,3 +86,7 @@ python3 -m unittest discover -s tests -v
 ## 获取源码与维护
 
 [下载 v1.0.0 源码](https://github.com/PRCrecluse/fatepal-bazi-check/archive/refs/tags/v1.0.0.zip) 并解压后，在根目录运行 `python3 -m unittest discover -s tests -v`。源码使用 [MIT 许可](LICENSE)。欢迎按[贡献说明](CONTRIBUTING.md)提交可复现的合成样例。
+
+## 区分抄录冲突与换日差异
+
+四柱字符合法，仍可能出现年干与月干不相配的情况。先用 [FP-031 等 48 条录入样例](https://github.com/PRCrecluse/fatepal-devkit/tree/main/dataset)检查导入逻辑。如果两张盘各自都能通过，再用 [23 点换日对照 FPX-001](https://prcrecluse.github.io/fatepal/#case=FPX-001&lang=zh-CN)排查参数差异。校验器不会自行选择换日规则。

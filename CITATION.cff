@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite the version of FatePal Four Pillars Checker used for your calculation."
+title: "FatePal Four Pillars Checker"
+authors:
+  - name: "FatePal contributors"
+    website: "https://fatepal.ai"
+type: software
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/PRCrecluse/fatepal-bazi-check"
+url: "https://github.com/PRCrecluse/fatepal-bazi-check/releases/tag/v1.0.0"
+license: MIT
+keywords:
+  - data-validation
+  - chinese-astrology
+  - sexagenary-cycle
